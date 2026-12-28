@@ -14,7 +14,7 @@ COPY . .
 RUN cargo build --release
 
 # We do not need the Rust toolchain to run the binary!
-FROM debian:bullseye-slim AS runtime
+FROM debian:trixie-slim AS runtime
 WORKDIR /app
 
 ENV TZ=Pacific/Auckland
